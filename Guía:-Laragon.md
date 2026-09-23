@@ -52,15 +52,23 @@ Si visualizas una página en blanco o un índice de directorio, la instalación 
 
 WordPress 7.1 recomienda **PHP 8.3 o superior**.
 
+### PHP 8.3
+
+Descarga PHP 8.3 [clic aquí](https://drive.google.com/drive/folders/1wUZKQDnOiUnj3Clqk-a1KGbbPAbCRX0i?usp=sharing)
+
 * Haz clic en el botón "Stop".
-* Clic derecho en el texto "Menú" → **PHP → Versión**".
-* Descarga PHP 8.3 [clic aquí](https://drive.google.com/drive/folders/1pZoI1g5kGxijgxSbm6ehFh6m7-N8a_tR?usp=sharing) , descomprímela en `C:\laragon\bin\php\php-8.3.x` y vuelve a abrir el menú.
-* Clic derecho en el texto "Menú" → **PHP → Versión**.
-* Selecciona la versión y pulsa **Reload / Restart All**.
+* Clic derecho en el texto "Menú" → **PHP → Versión** → Dir:.
+* Descomprime la carpeta en `C:\laragon\bin\php\php-8.3.x` y vuelve a abrir el menú.
 
-<img width="668" height="447" alt="image" src="https://github.com/user-attachments/assets/8c3fb10b-7536-4d8c-985e-92fb06adaa69" />
+### Apache 2.4.62
 
-> La terminal de Laragon (**Menu → Terminal**, o `Ctrl + Alt + T`) ya trae PHP, MySQL, Git y Composer en el PATH.
+Descarga 2.4.62 [clic aquí](https://drive.google.com/drive/folders/1glBnEyjInXgJPgCRvFo3V7SFq7snGWz0?usp=sharing)
+
+* Clic derecho en el texto "Menú" → **Apache → Versión**.
+
+<img width="666" height="444" alt="image" src="https://github.com/user-attachments/assets/1553d262-533f-4c73-8780-66b362a23cd7" />
+
+> La terminal de Laragon (**Menú → Terminal**, o `Ctrl + Alt + T`) ya trae PHP, MySQL, Git y Composer en el PATH.
 
 ---
 
