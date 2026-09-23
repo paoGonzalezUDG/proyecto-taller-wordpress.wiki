@@ -1,0 +1,49 @@
+Figma es la herramienta de diseño de interfaces requerida para el desarrollo del taller. La inscripción a través del programa Figma Education otorga acceso gratuito al plan Profesional, lo que habilita el uso de Dev Mode para la inspección y extracción de código CSS, además de permitir la colaboración sin restricciones en el espacio de trabajo del equipo.
+
+## 1. Creación de cuenta institucional
+
+* Ingresa a [figma.com](https://www.figma.com/) y selecciona "Get started".
+
+* Regístrate utilizando estrictamente tu correo electrónico institucional (con dominio @alumnos.udg.mx). El uso de este dominio automatiza y acelera el proceso de validación en la plataforma.
+
+## 2. Solicitud del plan educativo
+
+Una vez creada la cuenta: 
+
+* Accede a la ruta [figma.com/education](https://www.figma.com/education/).
+
+* Selecciona el botón "Get verified" e inicia sesión con las credenciales que acabas de generar.
+
+## 3. Llenado del formulario de verificación
+
+Completa el cuestionario requerido con los siguientes parámetros:
+
+> Student or Educator?: Student.
+
+> Institution Type: Higher Education.
+
+> Why are you applying for a free Figma Education plan?: "Para el desarrollo de prácticas en el taller de diseño de interfaces y desarrollo web de la universidad."
+
+> School Name: Universidad de Guadalajara (o Centro Universitario de Tonalá).
+
+> Primary field of study: Selecciona el área correspondiente a tu carrera.
+
+> Expected graduation date: Ingresa la fecha estimada de finalización de tus estudios.
+
+## 4. Proceso de validación documental
+
+El sistema procesará la solicitud bajo uno de estos dos flujos:
+
+* Aprobación automática: Si Figma reconoce el dominio de la institución, el plan se activará inmediatamente.
+
+* Revisión manual: El sistema solicitará la carga de un documento probatorio que acredite tu estatus de estudiante activo. Es válido utilizar una fotografía de tu credencial vigente, el kardex impreso desde SIIAU o tu horario oficial del semestre en curso. Este proceso de revisión requiere hasta 48 horas, por lo que debe realizarse con antelación a la sesión de diseño.
+
+## 5. Acceso al entorno colaborativo
+
+* [Clic para ver proyecto en FIgma](https://www.figma.com/design/CN0BiZIyyV8NqCcH5saT3T/LIMPIEZA-DE-CALZADO--copia-?m=auto&t=hfweHPnkQDWpOczt-1)
+
+<img width="400" height="500" alt="WhatsApp Image 2026-09-23 at 11 01 31 AM" src="https://github.com/user-attachments/assets/8fb607e0-7695-4616-9c80-0b7ecfdaab4a" />
+
+* Duplicar proyecto
+
+<img width="378" height="546" alt="image" src="https://github.com/user-attachments/assets/447bbd94-746a-49f4-8bae-6499247b667a" />
