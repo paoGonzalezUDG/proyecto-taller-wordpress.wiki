@@ -30,6 +30,8 @@ Ruta de instalación: Mantén la ruta predeterminada (C:\laragon). Es imperativo
 
 * Haz clic en el botón "Start All". Los indicadores de **Apache** y **MySQL** no deben marcar error.
 
+https://github.com/user-attachments/assets/baa20ad3-996e-4663-9943-c2c08e849845
+
 > Atención: Durante la primera ejecución, el Firewall de Windows solicitará permisos independientes para Apache (servidor web) y MySQL (base de datos). Debes hacer clic en "Permitir acceso" en ambas alertas; de omitir este paso, el servidor será bloqueado y el entorno no funcionará.
 
 ## 4. Verificación del entorno
