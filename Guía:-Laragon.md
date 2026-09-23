@@ -63,9 +63,40 @@ Descarga PHP 8.3 [clic aquí](https://drive.google.com/drive/folders/1wUZKQDnOiU
 
 https://github.com/user-attachments/assets/5751dda7-c52d-468c-83a2-8f43f0ea0382
 
-## 7. Verificación del entorno
+## 5. Ajustar `php.ini`
 
-En la interfaz principal de Laragon:
+Laragon → **PHP → php.ini**. Busca y ajusta estos valores (son la causa de la mayoría de errores al subir medios a WordPress):
+
+```ini
+memory_limit = 512M
+upload_max_filesize = 128M
+post_max_size = 128M
+max_execution_time = 300
+max_input_vars = 3000
+```
+
+Y asegúrate de que estas extensiones estén **sin punto y coma** al inicio:
+
+```ini
+extension=curl
+extension=gd
+extension=intl
+extension=mbstring
+extension=mysqli
+extension=openssl
+extension=zip
+```
+
+Guarda y pulsa **Reload**.
+
+## 6. Activar mod_rewrite (URLs limpias)
+
+Sin esto, los enlaces permanentes de WordPress dan **404 en todas las páginas menos la portada**.
+
+1. Laragon → **Apache → modules → mod_rewrite** (debe quedar palomeado).
+2. **Reload**.
+
+## 7. Crear la carpeta del proyecto
 
 * Haz clic en el botón "Stop". Después, clic en "Root". Esto abrirá el directorio raíz del servidor (C:\laragon\www).
 
