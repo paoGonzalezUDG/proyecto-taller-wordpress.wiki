@@ -3,9 +3,11 @@ Laragon es un entorno de desarrollo para Windows que instala y configura los com
 ## 1. Descarga de Laragon Full (Versión 6)
 Se utilizará la versión Full, ya que incluye PHP, MySQL, Node, Composer y Git.
 
-* Ve a mi drive personal: [Drive](https://drive.google.com/drive/folders/1pZoI1g5kGxijgxSbm6ehFh6m7-N8a_tR?usp=sharing)
+* Ve a mi Drive personal: [Clic aquí](https://drive.google.com/drive/folders/1pZoI1g5kGxijgxSbm6ehFh6m7-N8a_tR?usp=sharing)
 
 * Localiza el directorio "Laragon" y descarga el archivo ejecutable.
+
+<img width="379" height="216" alt="image" src="https://github.com/user-attachments/assets/bcd503e9-43c9-4045-9679-698282057302" />
 
 ## 2. Proceso de instalación
 
@@ -13,7 +15,12 @@ Se utilizará la versión Full, ya que incluye PHP, MySQL, Node, Composer y Git.
 
 Ruta de instalación: Mantén la ruta predeterminada (C:\laragon). Es imperativo no instalar el software en directorios que contengan espacios en su nombre.
 
-Preferencias: En la ventana de opciones, es obligatorio marcar la casilla "Auto virtual hosts" para garantizar la creación automática de URLs locales. La opción "Run Laragon when Windows starts" es a discreción del usuario.
+* En las opciones marca:
+   - ✔ *Enable Laragon on Windows startup* (opcional)
+   - ✔ *Auto virtual hosts*
+   - Hostname format: `Automatic` (genera `carpeta.test`)
+
+<img width="413" height="407" alt="image" src="https://github.com/user-attachments/assets/a0d6325e-c2a0-49bd-95fc-129191e1563e" />
 
 * Haz clic en "Install" y espera la finalización del proceso.
 
@@ -21,22 +28,45 @@ Preferencias: En la ventana de opciones, es obligatorio marcar la casilla "Auto 
 
 * Abre la aplicación Laragon.
 
-* Haz clic en el botón "Start All".
+* Haz clic en el botón "Start All". Los indicadores de **Apache** y **MySQL** no deben marcar error.
 
-Atención: Durante la primera ejecución, el Firewall de Windows solicitará permisos independientes para Apache (servidor web) y MySQL (base de datos). Debes hacer clic en "Permitir acceso" en ambas alertas; de omitir este paso, el servidor será bloqueado y el entorno no funcionará.
+> Atención: Durante la primera ejecución, el Firewall de Windows solicitará permisos independientes para Apache (servidor web) y MySQL (base de datos). Debes hacer clic en "Permitir acceso" en ambas alertas; de omitir este paso, el servidor será bloqueado y el entorno no funcionará.
 
 ## 4. Verificación del entorno
 
-* En la interfaz principal de Laragon, haz clic en el botón "Root". Esto abrirá el directorio raíz del servidor (C:\laragon\www).
+En la interfaz principal de Laragon:
 
-* Todo proyecto web debe alojarse dentro de este directorio. Crea una nueva carpeta llamada recal.
+* Haz clic en el botón "Stop". Después, clic en "Root". Esto abrirá el directorio raíz del servidor (C:\laragon\www).
 
-* Corre los servicios.
+* Todo proyecto web debe alojarse dentro de este directorio. Crea una nueva carpeta llamada **recal**.
+
+* Clic en el botón "Start All".
 
 * Abre un navegador web e ingresa la dirección [http://recal.test](http://recal.test).
 
+<img width="658" height="441" alt="image" src="https://github.com/user-attachments/assets/87a60c07-a3f8-47b1-8d77-377f780fffa9" />
+
 Si visualizas una página en blanco o un índice de directorio, la instalación y configuración del servidor local fueron exitosas.
 
-## 5. Terminal integrada
+## 5. Configurar PHP 8.3
 
-Laragon incorpora una consola preconfigurada (Cmder). Al seleccionar el botón "Terminal" en la interfaz, se abrirá un entorno de línea de comandos con acceso directo a herramientas como php, npm, git y composer, sin necesidad de configurar variables de entorno en el sistema operativo.
+WordPress 7.1 recomienda **PHP 8.3 o superior**.
+
+* Haz clic en el botón "Stop".
+
+1. Clic derecho en el icono de Laragon → **PHP → Version**.
+2. Descarga PHP 8.3 [Descargar](https://drive.google.com/drive/folders/1pZoI1g5kGxijgxSbm6ehFh6m7-N8a_tR?usp=sharing) , descomprímela en `C:\laragon\bin\php\php-8.3.x` y vuelve a abrir el menú.
+3. Selecciona la versión y pulsa **Reload / Restart All**.
+
+Verifica:
+
+```bash
+php -v
+```
+
+> La terminal de Laragon (**Menu → Terminal**, o `Ctrl + Alt + T`) ya trae PHP, MySQL, Git y Composer en el PATH. Úsala en lugar de CMD cuando trabajes con este proyecto.
+
+<img width="661" height="432" alt="image" src="https://github.com/user-attachments/assets/255d2799-a76f-49ac-aa2b-f4871728e5c6" />
+
+
+---
