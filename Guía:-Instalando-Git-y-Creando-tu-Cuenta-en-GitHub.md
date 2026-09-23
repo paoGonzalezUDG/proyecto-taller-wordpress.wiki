@@ -50,3 +50,8 @@ En la misma línea de comandos, ejecuta:
 `git config --list`
 
 Revisa la salida de texto. Si tu nombre y correo electrónico aparecen en la lista, la configuración de Git y GitHub concluyó correctamente. Tu entorno está preparado para operar con repositorios.
+
+## Tutorial
+
+https://www.youtube.com/watch?v=jdXKwLNUfmg
+
