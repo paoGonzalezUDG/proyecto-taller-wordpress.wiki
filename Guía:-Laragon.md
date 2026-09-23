@@ -38,13 +38,13 @@ En la interfaz principal de Laragon:
 
 * Haz clic en el botón "Stop". Después, clic en "Root". Esto abrirá el directorio raíz del servidor (C:\laragon\www).
 
-* Todo proyecto web debe alojarse dentro de este directorio. Crea una nueva carpeta llamada **recal**.
+* Crea una nueva carpeta llamada **recal**.
 
 * Clic en el botón "Start All".
 
 * Abre un navegador web e ingresa la dirección [http://recal.test](http://recal.test).
 
-<img width="658" height="441" alt="image" src="https://github.com/user-attachments/assets/87a60c07-a3f8-47b1-8d77-377f780fffa9" />
+https://github.com/user-attachments/assets/99cce6ec-290e-4d69-a6ea-7552e25ea36a
 
 Si visualizas una página en blanco o un índice de directorio, la instalación y configuración del servidor local fueron exitosas.
 
@@ -57,14 +57,17 @@ WordPress 7.1 recomienda **PHP 8.3 o superior**.
 Descarga PHP 8.3 [clic aquí](https://drive.google.com/drive/folders/1wUZKQDnOiUnj3Clqk-a1KGbbPAbCRX0i?usp=sharing)
 
 * Haz clic en el botón "Stop".
-* Clic derecho en el texto "Menú" → **PHP → Versión** → Dir:.
-* Descomprime la carpeta en `C:\laragon\bin\php\php-8.3.x` y vuelve a abrir el menú.
+* Clic derecho en el texto "Menú" → **PHP → Versión** → Dir:
+* Descomprime la carpeta en `C:\laragon\bin\php` y vuelve a abrir el menú.
+
+<img width="720" height="481" alt="image" src="https://github.com/user-attachments/assets/b64fcbfe-dd30-4823-9ada-8443c05bc2b8" />
 
 ### Apache 2.4.62
 
 Descarga 2.4.62 [clic aquí](https://drive.google.com/drive/folders/1glBnEyjInXgJPgCRvFo3V7SFq7snGWz0?usp=sharing)
 
-* Clic derecho en el texto "Menú" → **Apache → Versión**.
+* Clic derecho en el texto "Menú" → **Apache → Versión** → Dir:
+* Descomprime la carpeta en `C:\laragon\bin\apache` y vuelve a abrir el menú.
 
 <img width="666" height="444" alt="image" src="https://github.com/user-attachments/assets/1553d262-533f-4c73-8780-66b362a23cd7" />
 
