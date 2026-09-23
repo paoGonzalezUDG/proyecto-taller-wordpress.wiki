@@ -24,7 +24,7 @@ Esta cuenta servirá como repositorio remoto para el taller y como portafolio pr
 
 * Ejecuta el comando
 
-  `git --version.`
+      git --version.
 
 Si no cuentas con el software, el sistema desplegará un cuadro de diálogo sugiriendo la instalación de las "Command Line Tools". Acepta y sigue las instrucciones en pantalla.
 
@@ -35,9 +35,9 @@ Abre tu línea de comandos (Git Bash en Windows; Terminal en macOS) y ejecuta lo
 
 Bash
 
-`git config --global user.name "Tu Nombre y Apellido"`
+    git config --global user.name "Tu Nombre y Apellido"
 
-`git config --global user.email "elcorreo@queusasteengithub.com"`
+    git config --global user.email "elcorreo@queusasteengithub.com"
 
 (**Ojo:** Es vital usar exactamente el mismo correo con el que te registraste en GitHub en el paso 1).
 
@@ -47,7 +47,7 @@ El correo configurado aquí debe coincidir exactamente con el utilizado en el re
 
 En la misma línea de comandos, ejecuta:
 
-`git config --list`
+    git config --list
 
 Revisa la salida de texto. Si tu nombre y correo electrónico aparecen en la lista, la configuración de Git y GitHub concluyó correctamente. Tu entorno está preparado para operar con repositorios.
 
