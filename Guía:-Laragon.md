@@ -34,7 +34,36 @@ https://github.com/user-attachments/assets/baa20ad3-996e-4663-9943-c2c08e849845
 
 > Atención: Durante la primera ejecución, el Firewall de Windows solicitará permisos independientes para Apache (servidor web) y MySQL (base de datos). Debes hacer clic en "Permitir acceso" en ambas alertas; de omitir este paso, el servidor será bloqueado y el entorno no funcionará.
 
-## 4. Verificación del entorno
+## 4. Configurar PHP 8.3 y Apache 2.4.62 
+
+WordPress 7.1 recomienda **PHP 8.3 o superior**.
+
+### Apache 2.4.62
+
+Descarga 2.4.62 [clic aquí](https://drive.google.com/drive/folders/1glBnEyjInXgJPgCRvFo3V7SFq7snGWz0?usp=sharing)
+
+* Clic derecho en el texto "Menú" → **Apache → Versión** → Dir:
+
+<img width="666" height="444" alt="image" src="https://github.com/user-attachments/assets/1553d262-533f-4c73-8780-66b362a23cd7" />
+
+* Descomprime la carpeta en `C:\laragon\bin\apache` y vuelve a abrir el menú.
+
+https://github.com/user-attachments/assets/28550ab0-6245-4801-a842-1e8e0d8c0dcd
+
+### PHP 8.3
+
+Descarga PHP 8.3 [clic aquí](https://drive.google.com/drive/folders/1wUZKQDnOiUnj3Clqk-a1KGbbPAbCRX0i?usp=sharing)
+
+* Haz clic en el botón "Stop".
+* Clic derecho en el texto "Menú" → **PHP → Versión** → Dir:
+
+<img width="720" height="481" alt="image" src="https://github.com/user-attachments/assets/b64fcbfe-dd30-4823-9ada-8443c05bc2b8" />
+
+* Descomprime la carpeta en `C:\laragon\bin\php` y vuelve a abrir el menú.
+
+https://github.com/user-attachments/assets/5751dda7-c52d-468c-83a2-8f43f0ea0382
+
+## 7. Verificación del entorno
 
 En la interfaz principal de Laragon:
 
@@ -49,31 +78,6 @@ En la interfaz principal de Laragon:
 https://github.com/user-attachments/assets/99cce6ec-290e-4d69-a6ea-7552e25ea36a
 
 Si visualizas una página en blanco o un índice de directorio, la instalación y configuración del servidor local fueron exitosas.
-
-## 5. Configurar PHP 8.3 y Apache 2.4.62 
-
-WordPress 7.1 recomienda **PHP 8.3 o superior**.
-
-### PHP 8.3
-
-Descarga PHP 8.3 [clic aquí](https://drive.google.com/drive/folders/1wUZKQDnOiUnj3Clqk-a1KGbbPAbCRX0i?usp=sharing)
-
-* Haz clic en el botón "Stop".
-* Clic derecho en el texto "Menú" → **PHP → Versión** → Dir:
-* Descomprime la carpeta en `C:\laragon\bin\php` y vuelve a abrir el menú.
-
-<img width="720" height="481" alt="image" src="https://github.com/user-attachments/assets/b64fcbfe-dd30-4823-9ada-8443c05bc2b8" />
-
-### Apache 2.4.62
-
-Descarga 2.4.62 [clic aquí](https://drive.google.com/drive/folders/1glBnEyjInXgJPgCRvFo3V7SFq7snGWz0?usp=sharing)
-
-* Clic derecho en el texto "Menú" → **Apache → Versión** → Dir:
-* Descomprime la carpeta en `C:\laragon\bin\apache` y vuelve a abrir el menú.
-
-<img width="666" height="444" alt="image" src="https://github.com/user-attachments/assets/1553d262-533f-4c73-8780-66b362a23cd7" />
-
-> La terminal de Laragon (**Menú → Terminal**, o `Ctrl + Alt + T`) ya trae PHP, MySQL, Git y Composer en el PATH.
 
 ---
 
