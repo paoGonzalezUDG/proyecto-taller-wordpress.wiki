@@ -10,9 +10,11 @@ Visual Studio Code (VS Code) es el editor de código fuente que se utilizará a 
 
 * En la pantalla "Seleccione las tareas adicionales", es obligatorio marcar las siguientes opciones:
 
-> Agregar la acción "Abrir con Code" al menú contextual de archivo.
+ ✔ *Agregar la acción "Abrir con Code" al menú contextual del archivo*
 
-> Agregar la acción "Abrir con Code" al menú contextual de directorio.
+ ✔ *Agregar la acción "Abrir con Code" al menú contextual del directorio*
+
+ ✔ *Agregar a PATH* ← **esta es imprescindible**
 
 Esto permite abrir cualquier carpeta directamente en el editor mediante el clic derecho. Concluye la instalación.
 
