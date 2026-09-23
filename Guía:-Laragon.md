@@ -65,7 +65,7 @@ https://github.com/user-attachments/assets/5751dda7-c52d-468c-83a2-8f43f0ea0382
 
 ## 5. Ajustar `php.ini`
 
-Laragon → **PHP → php.ini**. Busca y ajusta estos valores (son la causa de la mayoría de errores al subir medios a WordPress):
+Menú → **PHP → php.ini**. Busca y ajusta estos valores (son la causa de la mayoría de errores al subir medios a WordPress):
 
 ```ini
 memory_limit = 512M
@@ -95,8 +95,12 @@ https://github.com/user-attachments/assets/f8684481-aa03-478c-9865-ba2d0c690de9
 
 Sin esto, los enlaces permanentes de WordPress dan **404 en todas las páginas menos la portada**.
 
-1. Laragon → **Apache → modules → mod_rewrite** (debe quedar palomeado).
+1. Menú → **Apache → httpd.conf → mod_rewrite  → LoadModule rewrite_module modules/mod_rewrite.so ** (debe quedar sin el #).
 2. **Reload**.
+
+<img width="670" height="445" alt="image" src="https://github.com/user-attachments/assets/2cc22397-add6-467c-a593-fe3c77de934d" />
+
+https://github.com/user-attachments/assets/363fddec-3dc3-4134-8871-093bc270631b
 
 ## 7. Crear la carpeta del proyecto
 
