@@ -1,4 +1,4 @@
-# Bienvenida al taller de desarrollo web: WordPress + Elementor
+# Bienvenid@s al taller de desarrollo web: WordPress + Elementor
 
 Este es el repositorio oficial del taller. Aquí encontrarás toda la documentación, guías de instalación y ejercicios necesarios para el desarrollo de las sesiones prácticas.
 
