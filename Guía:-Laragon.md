@@ -69,10 +69,10 @@ Laragon → **PHP → php.ini**. Busca y ajusta estos valores (son la causa de l
 
 ```ini
 memory_limit = 512M
-upload_max_filesize = 128M
-post_max_size = 128M
-max_execution_time = 300
-max_input_vars = 3000
+upload_max_filesize = 2G
+post_max_size = 2G
+max_execution_time = 36000
+max_input_vars = 1000
 ```
 
 Y asegúrate de que estas extensiones estén **sin punto y coma** al inicio:
@@ -88,6 +88,8 @@ extension=zip
 ```
 
 Guarda y pulsa **Reload**.
+
+https://github.com/user-attachments/assets/f8684481-aa03-478c-9865-ba2d0c690de9
 
 ## 6. Activar mod_rewrite (URLs limpias)
 
