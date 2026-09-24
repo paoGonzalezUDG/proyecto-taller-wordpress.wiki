@@ -110,20 +110,6 @@ Descargar el gestor de base de datos:
 
 https://github.com/user-attachments/assets/627b4a77-6865-48fe-996e-e0d5c59b782b
 
-## 8. Crear la carpeta del proyecto
-
-* Haz clic en el botón "Stop". Después, clic en "Root". Esto abrirá el directorio raíz del servidor (C:\laragon\www).
-
-* Crea una nueva carpeta llamada **recal**.
-
-* Clic en el botón "Start All".
-
-* Abre un navegador web e ingresa la dirección [http://recal.test](http://recal.test).
-
-https://github.com/user-attachments/assets/99cce6ec-290e-4d69-a6ea-7552e25ea36a
-
-Si visualizas una página en blanco o un índice de directorio, la instalación y configuración del servidor local fueron exitosas.
-
 ---
 
 ## Referencias
