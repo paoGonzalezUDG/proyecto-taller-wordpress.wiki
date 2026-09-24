@@ -22,5 +22,5 @@ El objetivo es aprender a construir un proyecto web real desde cero utilizando h
 
 [Laragon](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Gu%C3%ADa:-Laragon): Servidor local.
 
-[WordPress](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Gu%C3%ADa:-Laragon): CMS.
+[WordPress](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Gu%C3%ADa:-WordPress): CMS.
 
