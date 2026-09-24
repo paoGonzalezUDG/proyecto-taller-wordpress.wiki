@@ -15,6 +15,8 @@ Contraseña universal:
 Correo electrónico
 > TU_CORREO
 
+https://github.com/user-attachments/assets/f5f0598e-857c-449d-aba6-49ba3ce3b80d
+
 
 ### Datos de la empresa:
 
