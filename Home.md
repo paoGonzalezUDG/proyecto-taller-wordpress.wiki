@@ -12,11 +12,11 @@ El objetivo es aprender a construir un proyecto web real desde cero utilizando h
 
 ## Guías
 
+[Figma Education](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Gu%C3%ADa:-Figma-Education): Para el diseño visual y maquetación.
+
 [Visual Studio Code](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Guía:-Visual-Studio-Code): Editor profesional.
 
 [Extensiones de Chrome](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Gu%C3%ADa:-Potenciando-tu-Navegador-con-Extensiones-de-Chrome): Herramientas para potencializar tus proyectos.
-
-[Figma Education](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Gu%C3%ADa:-Figma-Education): Para el diseño visual y maquetación.
 
 [Git & GitHub](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Gu%C3%ADa:-Instalando-Git-y-Creando-tu-Cuenta-en-GitHub): Para el control de versiones y trabajo colaborativo.
 
