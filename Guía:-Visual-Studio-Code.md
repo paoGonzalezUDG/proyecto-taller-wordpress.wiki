@@ -39,17 +39,3 @@ Esto permite abrir cualquier carpeta directamente en el editor mediante el clic 
 > PHP Intelephense: Proporciona autocompletado y análisis de código para PHP.
 
 > Prettier - Code formatter: Formatea el código automáticamente para mantener un estándar de estilo.
-
-## 3. Verificación del entorno
-
-Para confirmar que el editor está configurado correctamente:
-
-* Navega al directorio raíz de tu servidor local y localiza la carpeta del proyecto (C:\laragon\www\recal).
-
-* Haz clic derecho sobre la carpeta y selecciona "Abrir con Code" (en macOS, arrastra la carpeta hacia la ventana de VS Code).
-
-* En el panel del explorador izquierdo, haz clic en el icono "Nuevo archivo" y nómbralo index.html.
-
-* En la primera línea del archivo, escribe un signo de exclamación (!) y presiona la tecla Tab o Enter.
-
-El editor debe generar automáticamente la estructura básica de un documento HTML5 (funcionalidad de Emmet). Si esto ocurre, el entorno está listo para su uso.
