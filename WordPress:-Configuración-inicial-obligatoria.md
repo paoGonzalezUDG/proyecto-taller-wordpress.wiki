@@ -108,6 +108,9 @@ Repetir proceso hasta quedar dos temas:
 
 <img width="1747" height="449" alt="image" src="https://github.com/user-attachments/assets/6760e2a0-57b6-4a07-b71c-689c07143ca1" />
 
+<img width="990" height="450" alt="image" src="https://github.com/user-attachments/assets/3b108666-9010-4eb7-b64b-33a84cdaa6ae" />
+
+
 ### Referencias
 
 https://www.youtube.com/watch?v=ocFamDc4Wu4
