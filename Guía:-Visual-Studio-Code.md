@@ -1,5 +1,3 @@
-Visual Studio Code (VS Code) es el editor de código fuente que se utilizará a lo largo del taller para la edición de HTML, CSS, JavaScript y PHP.
-
 ## 1. Descarga e instalación
 
 * Ingresa a la página oficial: [code.visualstudio.com](https://code.visualstudio.com/) y descarga el instalador correspondiente a tu sistema operativo.
@@ -39,3 +37,12 @@ Esto permite abrir cualquier carpeta directamente en el editor mediante el clic 
 > PHP Intelephense: Proporciona autocompletado y análisis de código para PHP.
 
 > Prettier - Code formatter: Formatea el código automáticamente para mantener un estándar de estilo.
+
+<img width="272" height="292" alt="image" src="https://github.com/user-attachments/assets/3e35d5d0-d854-4dd0-8713-18d390497260" />
+
+<img width="422" height="318" alt="image" src="https://github.com/user-attachments/assets/806a85d2-c292-470f-b6f5-b6a8871db62c" />
+
+***
+
+**Paso 3:** Instalar extensiones de Chrome recomendadas.
+      → [Guía: Potenciando tu Navegador con Extensiones de Chrome](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Gu%C3%ADa:-Potenciando-tu-Navegador-con-Extensiones-de-Chrome)
