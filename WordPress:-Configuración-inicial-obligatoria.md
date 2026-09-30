@@ -110,6 +110,36 @@ Repetir proceso hasta quedar dos temas:
 
 <img width="990" height="450" alt="image" src="https://github.com/user-attachments/assets/3b108666-9010-4eb7-b64b-33a84cdaa6ae" />
 
+Haz lo mismo con el resto de los plugins:
+
+> Duplicate Page
+
+<img width="548" height="175" alt="image" src="https://github.com/user-attachments/assets/f56af9c8-b84e-46bb-aacd-ff8d8d7a2604" />
+
+> Rank Math SEO
+
+<img width="526" height="223" alt="image" src="https://github.com/user-attachments/assets/540c7221-6a50-490a-b15a-0ba935539fc9" />
+
+> Shortcode in Menus
+
+<img width="534" height="150" alt="image" src="https://github.com/user-attachments/assets/b6c0d2ad-6457-4561-a0bc-f032f90bfd78" />
+
+> ShortPixel Image Optimizer
+
+<img width="533" height="198" alt="image" src="https://github.com/user-attachments/assets/126cd901-4e5a-410c-afed-1b088b9a5e1a" />
+
+> Site Kit by Google – Analytics, Search Console, AdSense, Speed
+
+<img width="515" height="216" alt="image" src="https://github.com/user-attachments/assets/b7c7ebb0-0e27-47f8-9ecc-36330ee30f31" />
+
+> Sticky Header Effects for Elementor
+
+<img width="531" height="196" alt="image" src="https://github.com/user-attachments/assets/4ad70540-1ddf-43ce-8444-4d23d92eaeec" />
+
+> WP Fastest Cache – Plugin de caché para WordPress
+
+<img width="532" height="157" alt="image" src="https://github.com/user-attachments/assets/46b3c250-22c4-4d04-9d00-25f77721ecd7" />
+
 
 ### Referencias
 
