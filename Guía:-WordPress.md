@@ -65,5 +65,4 @@ https://github.com/user-attachments/assets/f5f0598e-857c-449d-aba6-49ba3ce3b80d
 ***
 
 
-**Paso 2:** Configuración inicial obligatoria:
-      → [Guía de Figma Education](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Gu%C3%ADa:-Figma-Education)
+**Paso 2:** → [WordPress: Configuración inicial obligatoria](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/WordPress:-Configuraci%C3%B3n-inicial-obligatoria)
