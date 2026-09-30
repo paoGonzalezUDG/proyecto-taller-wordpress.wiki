@@ -65,6 +65,8 @@ https://github.com/user-attachments/assets/5751dda7-c52d-468c-83a2-8f43f0ea0382
 
 En Laragon, Menú → **PHP → php.ini**  → Ctrl F. Busca y ajusta estos valores (son la causa de la mayoría de errores al subir medios a WordPress):
 
+<img width="1073" height="713" alt="image" src="https://github.com/user-attachments/assets/92c58ed4-e242-4196-83c6-5936e58dbaa5" />
+
 ```ini
 memory_limit = 512M
 upload_max_filesize = 2G
@@ -89,8 +91,7 @@ https://github.com/user-attachments/assets/f8684481-aa03-478c-9865-ba2d0c690de9
 
 Sin esto, los enlaces permanentes de WordPress dan **404 en todas las páginas menos la portada**.
 
-1. Menú → **Apache → httpd.conf → mod_rewrite → LoadModule rewrite_module modules/mod_rewrite.so ** (debe quedar sin el #).
-2. **Reload**.
+* En Laragon, Menú → **Apache → httpd.conf → mod_rewrite → LoadModule rewrite_module modules/mod_rewrite.so ** (debe quedar sin el #).
 
 <img width="670" height="445" alt="image" src="https://github.com/user-attachments/assets/2cc22397-add6-467c-a593-fe3c77de934d" />
 
