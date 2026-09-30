@@ -110,3 +110,7 @@ https://github.com/user-attachments/assets/627b4a77-6865-48fe-996e-e0d5c59b782b
 ## Referencias
 
 https://youtu.be/uoT8Sn8Ixxo?si=f3LVqsG5oQeZYDVU
+
+***
+
+→ [Regresar a la sesión 1](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress)
