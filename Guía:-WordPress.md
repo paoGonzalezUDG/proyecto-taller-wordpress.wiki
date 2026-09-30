@@ -1,8 +1,28 @@
-## 1. WordPress desde Laragon
+## 1. Verificar versiones PHP y Apache en Laragon
 
-### Desde Laragon:
+Antes de ejecutar el proyecto, verifica que Laragon esté configurado con las siguientes versiones:
+* PHP: 8.3.29
+* Apache: 2.4.62
 
-* Menú → Quick app → WordPress → Nombre del proyecto: recal
+<img width="663" height="125" alt="662525845-0fc28efa-cfaf-4e92-b675-96d4f7f91cec" src="https://github.com/user-attachments/assets/98659f50-9f89-4c15-8515-36b4adb45a9b" />
+
+En Laragon, puedes verificarlo desde:
+
+* Menú → Apache → Versión → Seleccionar versión 2.4.62
+
+<img width="666" height="236" alt="image" src="https://github.com/user-attachments/assets/6bc0224f-ddc5-4a0b-bcac-31a2266839d1" />
+
+* Menú → php → Versión → Seleccionar versión 8.3.29
+
+<img width="720" height="291" alt="image" src="https://github.com/user-attachments/assets/b29c3a1a-8daf-4fd3-b20a-6c7fd0116cf9" />
+
+## 2. Instalar WordPress en Laragon
+
+* En Laragon, Menú → Quick app → WordPress → recal
+
+<img width="667" height="449" alt="image" src="https://github.com/user-attachments/assets/74f13178-7353-41a4-97c8-c6f6d327664d" />
+
+* En Laragon, Menú → Quick app → WordPress → Nombre del proyecto: recal
 
 Usuario universal
 
