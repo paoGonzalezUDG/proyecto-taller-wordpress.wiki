@@ -82,4 +82,12 @@ Repetir proceso hasta quedar dos temas:
 
 <img width="833" height="401" alt="image" src="https://github.com/user-attachments/assets/5f491a48-4213-49d1-a0a9-09b9d38534de" />
 
+### 4. Herramientas
 
+* Menú izquierdo → Herramientas → Salud del sitio → Verificar que todo esté bien
+
+<img width="988" height="887" alt="image" src="https://github.com/user-attachments/assets/d59f1748-934a-4ba4-b8d8-82ed9dd0d80c" />
+
+### Referencias
+
+https://www.youtube.com/watch?v=ocFamDc4Wu4
