@@ -88,6 +88,26 @@ Repetir proceso hasta quedar dos temas:
 
 <img width="988" height="887" alt="image" src="https://github.com/user-attachments/assets/d59f1748-934a-4ba4-b8d8-82ed9dd0d80c" />
 
+### 5. Plugin
+
+* Menú izquierdo → Plugin 
+
+→ Plugins instalados  → Eliminar:
+
+> Akismet Anti-spam: Spam Protection
+
+> Hello Dolly
+
+<img width="454" height="398" alt="image" src="https://github.com/user-attachments/assets/779e032e-7595-4e9d-b2a2-c59231d37f0c" />
+
+***
+
+→ Añadir plugins  → Instalar y activar:
+
+> Elementor Website Builder – More Than Just a Page Builder
+
+<img width="1747" height="449" alt="image" src="https://github.com/user-attachments/assets/6760e2a0-57b6-4a07-b71c-689c07143ca1" />
+
 ### Referencias
 
 https://www.youtube.com/watch?v=ocFamDc4Wu4
