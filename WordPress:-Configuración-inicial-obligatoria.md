@@ -140,6 +140,10 @@ Haz lo mismo con el resto de los plugins:
 
 <img width="532" height="157" alt="image" src="https://github.com/user-attachments/assets/46b3c250-22c4-4d04-9d00-25f77721ecd7" />
 
+Al final, se debe ver así:
+
+<img width="1087" height="841" alt="image" src="https://github.com/user-attachments/assets/0eb6737b-2eb7-41c8-be90-1047857a591a" />
+
 
 ### Referencias
 
