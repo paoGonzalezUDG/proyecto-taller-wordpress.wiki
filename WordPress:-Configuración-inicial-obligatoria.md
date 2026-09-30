@@ -57,4 +57,29 @@ Regresar al panel:
 <img width="706" height="112" alt="image" src="https://github.com/user-attachments/assets/6c387dea-5618-46ce-9878-15acf3bc9af4" />
 
 
+### 3. Apariencia
+
+* Menú izquierdo → Apariencia 
+
+→ Temas → Instalar y activar Hello Elementor
+
+<img width="424" height="368" alt="image" src="https://github.com/user-attachments/assets/8ee020fe-6fbc-4555-b47b-5b6cc27251ec" />
+
+
+<img width="402" height="366" alt="image" src="https://github.com/user-attachments/assets/22ccd1ad-9490-451a-9b93-3ca12acd3c20" />
+
+
+<img width="400" height="357" alt="image" src="https://github.com/user-attachments/assets/d94fb333-1deb-41f8-8849-af9d74603404" />
+
+
+→ Temas → Eliminar el resto de los temas, menos Twenty Twenty-Five.
+
+<img width="397" height="347" alt="image" src="https://github.com/user-attachments/assets/6d98e278-dea0-4a16-8b8b-0f005f7e26a2" />
+
+<img width="719" height="799" alt="image" src="https://github.com/user-attachments/assets/eb3031de-387f-4774-981d-b293f96e2b28" />
+
+Repetir proceso hasta quedar dos temas:
+
+<img width="833" height="401" alt="image" src="https://github.com/user-attachments/assets/5f491a48-4213-49d1-a0a9-09b9d38534de" />
+
 
