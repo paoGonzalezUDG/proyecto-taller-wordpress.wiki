@@ -14,9 +14,11 @@ Regresar al panel:
 
 <img width="796" height="387" alt="image" src="https://github.com/user-attachments/assets/8ec49349-0c9f-4b78-9545-290bbebfe2f3" />
 
-### 2. Ajustes
+### 2. Menú izquierdo → Ajustes
 
-* Menú izquierdo → Ajustes → Generales → Personalizar datos empresa
+***
+
+* Generales → Personalizar datos empresa
 
 <img width="1004" height="508" alt="image" src="https://github.com/user-attachments/assets/87369fd7-0a9f-43de-a941-4d173d9a7559" />
 
@@ -35,6 +37,24 @@ Regresar al panel:
 <img width="762" height="884" alt="image" src="https://github.com/user-attachments/assets/363df94d-151b-4d7a-acba-d94dd4d6598c" />
 
 
+***
+
+* Lectura → "Una página estática (seleccionar abajo)" > Elige tu página principal en el menú desplegable "Página de inicio" > Guardar cambios.
+
+<img width="701" height="554" alt="image" src="https://github.com/user-attachments/assets/6c48f9e0-55cc-4c85-977b-d59bf1a4778a" />
+
+
+***
+
+* Comentarios 
+
+→ Ajustes por defecto de las entradas → Desmarcar casilla "Permitir avisos de enlaces de otros blogs (pingbacks y trackbacks) en las nuevas entradas".
+
+<img width="1335" height="559" alt="image" src="https://github.com/user-attachments/assets/a00817ab-5e54-4c13-9e6d-d514b7ca5213" />
+
+→ Para que un comentario aparezca → Marcar casillas:
+
+<img width="706" height="112" alt="image" src="https://github.com/user-attachments/assets/6c387dea-5618-46ce-9878-15acf3bc9af4" />
 
 
 
