@@ -140,10 +140,14 @@ Haz lo mismo con el resto de los plugins:
 
 <img width="532" height="157" alt="image" src="https://github.com/user-attachments/assets/46b3c250-22c4-4d04-9d00-25f77721ecd7" />
 
+< Complianz | GDPR/CCPA Cookie Consent
+
+<img width="523" height="217" alt="image" src="https://github.com/user-attachments/assets/d66c3646-7839-474b-9a0c-d1f48c1accbe" />
+
+
 Al final, se debe ver así:
 
-<img width="1087" height="841" alt="image" src="https://github.com/user-attachments/assets/0eb6737b-2eb7-41c8-be90-1047857a591a" />
-
+<img width="1154" height="895" alt="image" src="https://github.com/user-attachments/assets/3945e35c-7aad-4e8b-946b-47fdf81b4d23" />
 
 ### Referencias
 
