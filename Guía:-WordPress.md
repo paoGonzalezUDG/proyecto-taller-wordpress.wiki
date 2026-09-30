@@ -22,28 +22,30 @@ En Laragon, puedes verificarlo desde:
 
 <img width="667" height="449" alt="image" src="https://github.com/user-attachments/assets/74f13178-7353-41a4-97c8-c6f6d327664d" />
 
-* En Laragon, Menú → Quick app → WordPress → Nombre del proyecto: recal
+### Select a default language 
+Español [No español México] 
 
-Usuario universal
+### Título del sitio 
+> Español [No español México] 
+
+### Nombre de usuario
 
     taller2026B
 
-Contraseña universal:
+### Contraseña
 
     hPhhAP)EMlMSID0dqA
 
-Correo electrónico
-> TU_CORREO
+### Tu correo electrónico
+> DEJA_TU_CORREO
+
+### Acceder
+
+<img width="288" height="298" alt="image" src="https://github.com/user-attachments/assets/9d0f4998-d928-461d-a2a6-a4f50ae0b77e" />
+
+### Inicia sesión
+
+<img width="234" height="281" alt="image" src="https://github.com/user-attachments/assets/fda6a028-ac7b-4996-acbc-aa5664679f41" />
+
 
 https://github.com/user-attachments/assets/f5f0598e-857c-449d-aba6-49ba3ce3b80d
-
-
-### Datos de la empresa:
-
-* Título del sitio
-
-      Recal - Limpieza de calzado
-
-* Descripción corta
-
-      Limpieza y lavado de calzado laboral de seguridad. Bota, zapatos y reciclaje de todo tipo de E.P.I. y vestuario industrial.
