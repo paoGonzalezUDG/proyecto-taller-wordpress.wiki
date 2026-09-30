@@ -1,7 +1,4 @@
-Laragon es un entorno de desarrollo para Windows que instala y configura los componentes de un servidor local en un solo proceso.
-
 ## 1. Descarga de Laragon Full (Versión 6)
-Se utilizará la versión Full, ya que incluye PHP, MySQL, Node, Composer y Git.
 
 * Ve a mi Drive personal: [Clic aquí](https://drive.google.com/drive/folders/1pZoI1g5kGxijgxSbm6ehFh6m7-N8a_tR?usp=sharing)
 
@@ -40,22 +37,23 @@ WordPress 7.1 recomienda **PHP 8.3 o superior**.
 
 ### Apache 2.4.62
 
-Descarga 2.4.62 [clic aquí](https://drive.google.com/drive/folders/1glBnEyjInXgJPgCRvFo3V7SFq7snGWz0?usp=sharing)
+* Descarga 2.4.62 [clic aquí](https://drive.google.com/drive/folders/1glBnEyjInXgJPgCRvFo3V7SFq7snGWz0?usp=sharing)
 
-* Clic derecho en el texto "Menú" → **Apache → Versión** → Dir:
+<img width="337" height="307" alt="image" src="https://github.com/user-attachments/assets/5c83d4c5-c915-4b18-ba5e-15e996307168" />
+
+* En Laragon, Clic derecho en el texto "Menú" → **Apache → Versión** → Dir:
 
 <img width="666" height="444" alt="image" src="https://github.com/user-attachments/assets/1553d262-533f-4c73-8780-66b362a23cd7" />
 
 * Descomprime la carpeta en `C:\laragon\bin\apache` y vuelve a abrir el menú.
 
-https://github.com/user-attachments/assets/28550ab0-6245-4801-a842-1e8e0d8c0dcd
+https://github.com/user-attachments/assets/0947a758-75b4-42e7-9300-d38a67d32ab9
 
 ### PHP 8.3
 
 Descarga PHP 8.3 [clic aquí](https://drive.google.com/drive/folders/1wUZKQDnOiUnj3Clqk-a1KGbbPAbCRX0i?usp=sharing)
 
-* Haz clic en el botón "Stop".
-* Clic derecho en el texto "Menú" → **PHP → Versión** → Dir:
+* En Laragon, Clic derecho en el texto "Menú" → **PHP → Versión** → Dir:
 
 <img width="720" height="481" alt="image" src="https://github.com/user-attachments/assets/b64fcbfe-dd30-4823-9ada-8443c05bc2b8" />
 
@@ -65,7 +63,7 @@ https://github.com/user-attachments/assets/5751dda7-c52d-468c-83a2-8f43f0ea0382
 
 ## 5. Ajustar `php.ini`
 
-Menú → **PHP → php.ini**. Busca y ajusta estos valores (son la causa de la mayoría de errores al subir medios a WordPress):
+En Laragon, Menú → **PHP → php.ini**  → Ctrl F. Busca y ajusta estos valores (son la causa de la mayoría de errores al subir medios a WordPress):
 
 ```ini
 memory_limit = 512M
@@ -73,11 +71,7 @@ upload_max_filesize = 2G
 post_max_size = 2G
 max_execution_time = 36000
 max_input_vars = 1000
-```
 
-Y asegúrate de que estas extensiones estén **sin punto y coma** al inicio:
-
-```ini
 extension=curl
 extension=gd
 extension=intl
@@ -87,7 +81,7 @@ extension=openssl
 extension=zip
 ```
 
-Guarda y pulsa **Reload**.
+Guarda cambios.
 
 https://github.com/user-attachments/assets/f8684481-aa03-478c-9865-ba2d0c690de9
 
