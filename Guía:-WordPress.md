@@ -54,4 +54,16 @@ https://github.com/user-attachments/assets/f5f0598e-857c-449d-aba6-49ba3ce3b80d
 
 * [Front-end](http://recal.test/)
 
+<img width="793" height="861" alt="image" src="https://github.com/user-attachments/assets/5f25f840-12d5-4de3-b87d-7f1e0f34a2ab" />
+
+
 * [Back-end](http://recal.test/wp-admin/)
+
+<img width="784" height="896" alt="image" src="https://github.com/user-attachments/assets/a6f903ec-ceab-42cf-85e1-b6c0f7c88295" />
+
+
+***
+
+
+**Paso 2:** Configuración inicial obligatoria:
+      → [Guía de Figma Education](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Gu%C3%ADa:-Figma-Education)
