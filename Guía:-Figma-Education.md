@@ -71,3 +71,10 @@ Con un elemento seleccionado, el panel derecho te da:
 > El CSS que genera Figma es **una referencia, no un entregable**. Suele traer posicionamiento absoluto y medidas en píxeles fijos. Tú escribes CSS mantenible: flexbox, grid, `rem` y variables.
 
 <img width="1598" height="906" alt="image" src="https://github.com/user-attachments/assets/19e24133-1c74-442b-8900-2aae32f69d52" />
+
+
+***
+
+
+**Paso 2:** Instalar **Visual Studio Code** + extensiones recomendadas.
+      → [Guía: Visual Studio Code](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Gu%C3%ADa:-Visual-Studio-Code)
