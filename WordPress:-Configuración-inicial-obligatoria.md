@@ -152,3 +152,8 @@ Al final, se debe ver así:
 ### Referencias
 
 https://www.youtube.com/watch?v=ocFamDc4Wu4
+
+
+***
+
+Paso 3: → [Guía](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Activar-WP_DEBUG-para-ver-errores-reales)
