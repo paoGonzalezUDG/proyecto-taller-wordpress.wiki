@@ -25,3 +25,6 @@ define( 'WP_MEMORY_LIMIT', '512M' );
 <img width="1356" height="745" alt="image" src="https://github.com/user-attachments/assets/302e14fc-23aa-4aac-91a4-1e920d7ec1b2" />
 
 
+***
+
+→ [Regresar a la sesión 2](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress)
