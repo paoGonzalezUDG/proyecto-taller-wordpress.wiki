@@ -120,7 +120,7 @@ Deja la misma configuración
 
 > Secundario
 
-<img width="279" height="555" alt="image" src="https://github.com/user-attachments/assets/eefc629b-7927-4d25-8866-ab858b98724b" />
+<img width="275" height="549" alt="image" src="https://github.com/user-attachments/assets/dbf58960-d1dc-4516-a66f-b9f8295e2bed" />
 
 > Texto
 
@@ -138,26 +138,43 @@ Deja la misma configuración
 
 <img width="284" height="275" alt="image" src="https://github.com/user-attachments/assets/5134b871-af35-413d-a8a3-53ccfd64c38d" />
 
+* Espaciado de párrafos
+
+<img width="290" height="274" alt="image" src="https://github.com/user-attachments/assets/fa41aa65-1df8-4ff1-b39b-65e7c8cecd06" />
+
 ***
 
-* Configuración adicional
+> Enlace
+
+
+
+***
+
+### Configuración adicional
 
 <img width="293" height="666" alt="image" src="https://github.com/user-attachments/assets/ceb4897a-35f7-45f4-a805-4f7b762645e3" />
 
 Deja los siguientes parámetros igual:
 
+***
+
 ### General
 
 <img width="931" height="841" alt="image" src="https://github.com/user-attachments/assets/a3088085-ef16-4ec6-9bf2-5fea064846ed" />
+
+***
 
 ### Avanzado
 
 <img width="309" height="603" alt="image" src="https://github.com/user-attachments/assets/96a4008e-aa79-4bf6-8fd1-7b554f9b97cc" />
 
+***
+
 * Rendimiento
 
 <img width="375" height="576" alt="image" src="https://github.com/user-attachments/assets/f302f845-c929-4b5e-8da8-a29253b0739c" />
 
+***
 
 ### Configurar HTML
 
@@ -172,3 +189,4 @@ Deja los siguientes parámetros igual:
 > Encabezado
 
     Limpieza y reutilización de calzado laboral y EPI
+
