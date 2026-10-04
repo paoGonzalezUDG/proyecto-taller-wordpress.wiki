@@ -26,7 +26,7 @@ En Laragon, puedes verificarlo desde:
 Español [No español México] 
 
 ### Título del sitio 
-> Español [No español México] 
+> Recal - Limpieza de calzado 
 
 ### Nombre de usuario
 
