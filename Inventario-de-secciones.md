@@ -146,7 +146,67 @@ Deja la misma configuración
 
 > Enlace
 
+<img width="275" height="402" alt="image" src="https://github.com/user-attachments/assets/acb20624-976f-4504-9d3a-35deb73ea038" />
 
+***
+
+> H2
+
+<img width="274" height="368" alt="image" src="https://github.com/user-attachments/assets/2a9af4ec-32d4-4ae0-929b-0b2aa5001e40" />
+
+<img width="281" height="631" alt="image" src="https://github.com/user-attachments/assets/e807b742-accd-4ea8-85d3-3bb75704e94a" />
+
+***
+
+> H3
+
+<img width="280" height="369" alt="image" src="https://github.com/user-attachments/assets/ef6b4e8e-e245-45c7-bed1-c6fae2524fed" />
+
+***
+
+> H4
+
+<img width="279" height="380" alt="image" src="https://github.com/user-attachments/assets/f7fbb4fb-05db-4b38-a4ef-18f65a547cb2" />
+
+
+***
+
+* Guardar cambios
+
+***
+
+### Botones
+
+<img width="289" height="359" alt="image" src="https://github.com/user-attachments/assets/8526f265-d8d1-40b5-a786-7743cf779bb1" />
+
+***
+
+> Tipografía
+
+<img width="297" height="443" alt="image" src="https://github.com/user-attachments/assets/87978056-b106-486c-b893-ef499e1e9c16" />
+
+***
+
+> Color de texto
+
+<img width="285" height="602" alt="image" src="https://github.com/user-attachments/assets/d7e5e365-ae9b-4b22-b2c9-41c26a7faac5" />
+
+***
+
+> Tipo de borde
+
+<img width="286" height="383" alt="image" src="https://github.com/user-attachments/assets/2f979c8e-313d-49e2-b06e-a3f3d808f837" />
+<img width="279" height="462" alt="image" src="https://github.com/user-attachments/assets/bf22524d-cf4b-46c5-8d33-06b8ca31db0f" />
+
+***
+
+> Relleno
+
+<img width="285" height="669" alt="image" src="https://github.com/user-attachments/assets/c5c3eacd-9546-4827-983a-fa906a547e98" />
+
+***
+
+* Guardar cambios
 
 ***
 
