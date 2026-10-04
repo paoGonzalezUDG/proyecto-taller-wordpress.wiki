@@ -1,10 +1,10 @@
-## Página principal
+# Página principal
 
-### 1. Editar con WordPress
+## 1. Editar con WordPress
 
 <img width="637" height="435" alt="image" src="https://github.com/user-attachments/assets/285313e7-debc-4ce3-ac04-11716f1913ad" />
 
-* Cambiar título
+### Cambiar título
 
 Reemplazar el texto `Principal` por:
 
@@ -14,8 +14,7 @@ Reemplazar el texto `Principal` por:
 
 <img width="585" height="185" alt="image" src="https://github.com/user-attachments/assets/d4b14631-e01d-497f-8771-8855fab42ab3" />
 
-
-* Agregar preview
+### Agregar preview
 
 [Descargar imagen preview.jpg](https://drive.google.com/drive/folders/1wtrlDP-H0BEnNDXH2c2WC6IBDHqoL_0U?usp=sharing)
 
@@ -27,11 +26,11 @@ Reemplazar el texto `Principal` por:
 
 ***
 
-### 2. Editar con Elementor
+## 2. Editar con Elementor
 
 <img width="976" height="208" alt="image" src="https://github.com/user-attachments/assets/8564a27e-10f0-4ccf-ae1a-47277441875a" />
 
-* Ajustes de Página
+### Ajustes de Página
 
 <img width="307" height="708" alt="image" src="https://github.com/user-attachments/assets/0470bf7c-77fa-407f-8af9-0e9c79972696" />
 
@@ -45,21 +44,21 @@ Extracto
 
 <img width="272" height="687" alt="image" src="https://github.com/user-attachments/assets/ebdf552f-a5ff-4d64-862e-57a5abe184d0" />
 
-* Ajustes del sitio
+### Ajustes del sitio
 
 <img width="291" height="339" alt="image" src="https://github.com/user-attachments/assets/9de3612d-ca15-4ef1-9fd6-53f776a10ef8" />
 
-Configuración adicional
+### Configuración adicional
 
 <img width="293" height="666" alt="image" src="https://github.com/user-attachments/assets/ceb4897a-35f7-45f4-a805-4f7b762645e3" />
 
 Deja los siguientes parámetros igual:
 
-* General
+### General
 
 <img width="931" height="841" alt="image" src="https://github.com/user-attachments/assets/a3088085-ef16-4ec6-9bf2-5fea064846ed" />
 
-* Avanzado
+### Avanzado
 
 <img width="309" height="603" alt="image" src="https://github.com/user-attachments/assets/96a4008e-aa79-4bf6-8fd1-7b554f9b97cc" />
 
@@ -67,15 +66,16 @@ Deja los siguientes parámetros igual:
 
 <img width="375" height="576" alt="image" src="https://github.com/user-attachments/assets/f302f845-c929-4b5e-8da8-a29253b0739c" />
 
-
-
-### 5. Configurar HTML
+### Configurar HTML
 
 * Agregar sección
 
-
 <img width="185" height="107" alt="image" src="https://github.com/user-attachments/assets/15899adc-39cf-485d-b9bf-adb53faf5ced" />
+
 <img width="261" height="194" alt="image" src="https://github.com/user-attachments/assets/d565989a-ed89-40e4-a424-479b02795c01" />
 
+* Hero
 
-https://drive.google.com/drive/folders/1wtrlDP-H0BEnNDXH2c2WC6IBDHqoL_0U?usp=sharing
+> Encabezado
+
+    Limpieza y reutilización de calzado laboral y EPI
