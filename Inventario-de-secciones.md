@@ -38,7 +38,23 @@ Reemplazar el texto `Principal` por:
 <img width="185" height="107" alt="image" src="https://github.com/user-attachments/assets/15899adc-39cf-485d-b9bf-adb53faf5ced" />
 <img width="261" height="194" alt="image" src="https://github.com/user-attachments/assets/d565989a-ed89-40e4-a424-479b02795c01" />
 
-### 4. Configurar HTML
+* Ajustes de Página
+
+<img width="307" height="708" alt="image" src="https://github.com/user-attachments/assets/0470bf7c-77fa-407f-8af9-0e9c79972696" />
+
+Título
+
+    Recal limpieza profesional de calzado
+
+Extracto
+
+    Especialistas en limpieza y reacondicionamiento de calzado laboral, EPI y vestuario técnico. +20 años de experiencia. Solicita tu recogida hoy.
+
+<img width="278" height="593" alt="image" src="https://github.com/user-attachments/assets/f1d9fea5-9279-4bb8-847f-19773cefdbb2" />
+
+
+
+### 5. Configurar HTML
 
 
 https://drive.google.com/drive/folders/1wtrlDP-H0BEnNDXH2c2WC6IBDHqoL_0U?usp=sharing
