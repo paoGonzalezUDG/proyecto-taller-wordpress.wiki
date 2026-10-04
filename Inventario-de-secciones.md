@@ -31,13 +31,6 @@ Reemplazar el texto `Principal` por:
 
 <img width="976" height="208" alt="image" src="https://github.com/user-attachments/assets/8564a27e-10f0-4ccf-ae1a-47277441875a" />
 
-
-* Agregar sección
-
-
-<img width="185" height="107" alt="image" src="https://github.com/user-attachments/assets/15899adc-39cf-485d-b9bf-adb53faf5ced" />
-<img width="261" height="194" alt="image" src="https://github.com/user-attachments/assets/d565989a-ed89-40e4-a424-479b02795c01" />
-
 * Ajustes de Página
 
 <img width="307" height="708" alt="image" src="https://github.com/user-attachments/assets/0470bf7c-77fa-407f-8af9-0e9c79972696" />
@@ -50,11 +43,22 @@ Extracto
 
     Especialistas en limpieza y reacondicionamiento de calzado laboral, EPI y vestuario técnico. +20 años de experiencia. Solicita tu recogida hoy.
 
-<img width="278" height="593" alt="image" src="https://github.com/user-attachments/assets/f1d9fea5-9279-4bb8-847f-19773cefdbb2" />
+<img width="278" height="448" alt="image" src="https://github.com/user-attachments/assets/f920d754-5ee3-4040-9092-a7afc6f0e108" />
+
+* Ajustes del sitio
+
+<img width="291" height="339" alt="image" src="https://github.com/user-attachments/assets/9de3612d-ca15-4ef1-9fd6-53f776a10ef8" />
+
 
 
 
 ### 5. Configurar HTML
+
+* Agregar sección
+
+
+<img width="185" height="107" alt="image" src="https://github.com/user-attachments/assets/15899adc-39cf-485d-b9bf-adb53faf5ced" />
+<img width="261" height="194" alt="image" src="https://github.com/user-attachments/assets/d565989a-ed89-40e4-a424-479b02795c01" />
 
 
 https://drive.google.com/drive/folders/1wtrlDP-H0BEnNDXH2c2WC6IBDHqoL_0U?usp=sharing
