@@ -43,7 +43,7 @@ Extracto
 
     Especialistas en limpieza y reacondicionamiento de calzado laboral, EPI y vestuario técnico. +20 años de experiencia. Solicita tu recogida hoy.
 
-<img width="278" height="448" alt="image" src="https://github.com/user-attachments/assets/f920d754-5ee3-4040-9092-a7afc6f0e108" />
+<img width="272" height="687" alt="image" src="https://github.com/user-attachments/assets/ebdf552f-a5ff-4d64-862e-57a5abe184d0" />
 
 * Ajustes del sitio
 
