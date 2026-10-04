@@ -24,6 +24,11 @@ define( 'WP_MEMORY_LIMIT', '512M' );
 
 <img width="1356" height="745" alt="image" src="https://github.com/user-attachments/assets/302e14fc-23aa-4aac-91a4-1e920d7ec1b2" />
 
+* Si no marca error, dejemos el archivo `wp-config.php` en su configuración inicial:
+
+```php
+define( 'WP_DEBUG', false);
+```
 
 ***
 
