@@ -1,8 +1,8 @@
-# Página principal
-
 ## 1. Editar con WordPress
 
 <img width="637" height="435" alt="image" src="https://github.com/user-attachments/assets/285313e7-debc-4ce3-ac04-11716f1913ad" />
+
+***
 
 ### Cambiar título
 
@@ -13,6 +13,8 @@ Reemplazar el texto `Principal` por:
 <img width="290" height="238" alt="image" src="https://github.com/user-attachments/assets/91d63586-0aaa-4ce8-a485-0a5ebda809e4" />
 
 <img width="585" height="185" alt="image" src="https://github.com/user-attachments/assets/d4b14631-e01d-497f-8771-8855fab42ab3" />
+
+***
 
 ### Agregar preview
 
@@ -30,9 +32,13 @@ Reemplazar el texto `Principal` por:
 
 <img width="976" height="208" alt="image" src="https://github.com/user-attachments/assets/8564a27e-10f0-4ccf-ae1a-47277441875a" />
 
+***
+
 ### Ajustes de Página
 
 <img width="307" height="708" alt="image" src="https://github.com/user-attachments/assets/0470bf7c-77fa-407f-8af9-0e9c79972696" />
+
+***
 
 Título
 
@@ -44,14 +50,19 @@ Extracto
 
 <img width="272" height="687" alt="image" src="https://github.com/user-attachments/assets/ebdf552f-a5ff-4d64-862e-57a5abe184d0" />
 
+***
+
 ### Ajustes del sitio
 
 <img width="291" height="339" alt="image" src="https://github.com/user-attachments/assets/9de3612d-ca15-4ef1-9fd6-53f776a10ef8" />
 
-* Colores globales
+***
+
+### Colores globales
 
 <img width="288" height="185" alt="image" src="https://github.com/user-attachments/assets/71aeb615-9738-4209-bf6b-ec1b4c601af0" />
 
+***
 
 > Principal
 
@@ -69,9 +80,13 @@ Extracto
 
     #91D52C
 
+***
+
 * Colores personalizados
 
 <img width="273" height="449" alt="image" src="https://github.com/user-attachments/assets/ff0cda32-17d9-46b8-84e0-0a815f79f9f3" />
+
+***
 
 > Blanco
 
@@ -85,11 +100,32 @@ Extracto
 
 <img width="274" height="351" alt="image" src="https://github.com/user-attachments/assets/d8e129fc-0267-4b42-bb3a-c0c85adf277f" />
 
+***
 
-* Tipografía
+### Fuentes globales
+
+* Desactivar `Mostrar ajustes globales`
+
+<img width="291" height="174" alt="image" src="https://github.com/user-attachments/assets/6b22a62b-2222-4825-a070-a977771cf0d3" />
+
+***
+
+* Fuentes del sistema
+
+Deja la misma configuración
+
+> Principal
+
+<img width="265" height="548" alt="image" src="https://github.com/user-attachments/assets/10f592c3-2be8-434e-baaa-70c776f4bf36" />
+
+
+***
+
+### Tipografía
 
 <img width="284" height="275" alt="image" src="https://github.com/user-attachments/assets/5134b871-af35-413d-a8a3-53ccfd64c38d" />
 
+***
 
 * Configuración adicional
 
@@ -108,6 +144,7 @@ Deja los siguientes parámetros igual:
 * Rendimiento
 
 <img width="375" height="576" alt="image" src="https://github.com/user-attachments/assets/f302f845-c929-4b5e-8da8-a29253b0739c" />
+
 
 ### Configurar HTML
 
