@@ -118,6 +118,19 @@ Deja la misma configuración
 
 <img width="265" height="548" alt="image" src="https://github.com/user-attachments/assets/10f592c3-2be8-434e-baaa-70c776f4bf36" />
 
+> Secundario
+
+<img width="279" height="555" alt="image" src="https://github.com/user-attachments/assets/eefc629b-7927-4d25-8866-ab858b98724b" />
+
+> Texto
+
+<img width="265" height="526" alt="image" src="https://github.com/user-attachments/assets/760b3e8e-fd1f-456f-b3ec-5c4f53ea28f7" />
+
+> Énfasis
+
+<img width="274" height="568" alt="image" src="https://github.com/user-attachments/assets/959fa724-47ce-4c55-8e99-ab28368acde0" />
+
+* Guardar cambios
 
 ***
 
