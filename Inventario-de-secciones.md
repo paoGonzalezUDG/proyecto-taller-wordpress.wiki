@@ -48,7 +48,50 @@ Extracto
 
 <img width="291" height="339" alt="image" src="https://github.com/user-attachments/assets/9de3612d-ca15-4ef1-9fd6-53f776a10ef8" />
 
-### Configuración adicional
+* Colores globales
+
+<img width="288" height="185" alt="image" src="https://github.com/user-attachments/assets/71aeb615-9738-4209-bf6b-ec1b4c601af0" />
+
+
+> Principal
+
+    #002B89
+
+> Secundario
+
+    #1B8700
+
+> Texto
+
+    #727272
+
+> Énfasis
+
+    #91D52C
+
+* Colores personalizados
+
+<img width="273" height="449" alt="image" src="https://github.com/user-attachments/assets/ff0cda32-17d9-46b8-84e0-0a815f79f9f3" />
+
+> Blanco
+
+    #FFFFFF
+
+> Gris Claro
+
+    #F2F4F7
+
+* Guardar cambios
+
+<img width="274" height="351" alt="image" src="https://github.com/user-attachments/assets/d8e129fc-0267-4b42-bb3a-c0c85adf277f" />
+
+
+* Tipografía
+
+<img width="284" height="275" alt="image" src="https://github.com/user-attachments/assets/5134b871-af35-413d-a8a3-53ccfd64c38d" />
+
+
+* Configuración adicional
 
 <img width="293" height="666" alt="image" src="https://github.com/user-attachments/assets/ceb4897a-35f7-45f4-a805-4f7b762645e3" />
 
