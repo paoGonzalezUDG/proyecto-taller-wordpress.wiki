@@ -210,6 +210,43 @@ Deja la misma configuración
 
 ***
 
+### Identidad del sitio
+
+<img width="282" height="420" alt="image" src="https://github.com/user-attachments/assets/e2ae3f7b-2c7d-4626-9507-ee1617f41bc6" />
+
+***
+
+> Nombre del sitio
+
+    Recal - Limpieza de calzado
+
+***
+
+> Descripción del sitio
+
+    Limpieza y lavado de calzado laboral de seguridad. Bota, zapatos y reciclaje de todo tipo de E.P.I. y vestuario industrial.
+
+***
+
+> Logotipo del sitio
+
+[Descargar logo](https://drive.google.com/drive/folders/1wtrlDP-H0BEnNDXH2c2WC6IBDHqoL_0U?usp=sharing)
+
+***
+
+> Favicon del sitio
+
+[Descargar favicon](https://drive.google.com/drive/folders/1wtrlDP-H0BEnNDXH2c2WC6IBDHqoL_0U?usp=sharing)
+
+***
+
+* Guardar cambios
+
+<img width="295" height="654" alt="image" src="https://github.com/user-attachments/assets/ef764403-aa68-461d-bd84-1a24fe863f74" />
+
+***
+
+
 ### Configuración adicional
 
 <img width="293" height="666" alt="image" src="https://github.com/user-attachments/assets/ceb4897a-35f7-45f4-a805-4f7b762645e3" />
@@ -250,3 +287,5 @@ Deja los siguientes parámetros igual:
 
     Limpieza y reutilización de calzado laboral y EPI
 
+
+***
