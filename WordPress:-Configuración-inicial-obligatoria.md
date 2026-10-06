@@ -201,7 +201,7 @@
 
 ***
 
-< Complianz | GDPR/CCPA Cookie Consent
+> Complianz | GDPR/CCPA Cookie Consent
 
 <img width="523" height="217" alt="image" src="https://github.com/user-attachments/assets/d66c3646-7839-474b-9a0c-d1f48c1accbe" />
 
