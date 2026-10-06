@@ -225,10 +225,10 @@
 
 ***
 
-## Referencias
-
-https://www.youtube.com/watch?v=ocFamDc4Wu4
+Paso 3: → [Activar WP_DEBUG para ver errores reales](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Activar-WP_DEBUG-para-ver-errores-reales)
 
 ***
 
-Paso 3: → [Activar WP_DEBUG para ver errores reales](https://github.com/paoGonzalezUDG/proyecto-taller-wordpress/wiki/Activar-WP_DEBUG-para-ver-errores-reales)
+## Referencias
+
+https://www.youtube.com/watch?v=ocFamDc4Wu4
