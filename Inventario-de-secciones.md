@@ -44,6 +44,8 @@ Reemplazar el texto `Principal` por:
 
 ### Ajustes de Página
 
+***
+
 <img width="307" height="708" alt="image" src="https://github.com/user-attachments/assets/0470bf7c-77fa-407f-8af9-0e9c79972696" />
 
 ***
