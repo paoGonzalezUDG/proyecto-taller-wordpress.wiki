@@ -60,6 +60,11 @@
 
 ***
 
+* Guardar cambios
+
+***
+
+
 * Lectura → "Una página estática (seleccionar abajo)" > Elige tu página principal en el menú desplegable "Página de inicio" > Guardar cambios.
 
 ***
@@ -120,19 +125,7 @@
 
 <img width="833" height="401" alt="image" src="https://github.com/user-attachments/assets/5f491a48-4213-49d1-a0a9-09b9d38534de" />
 
-***
-
-## 4. Herramientas
-
-* Menú izquierdo → Herramientas → Salud del sitio → Verificar que todo esté bien
-
-***
-
-<img width="988" height="887" alt="image" src="https://github.com/user-attachments/assets/d59f1748-934a-4ba4-b8d8-82ed9dd0d80c" />
-
-***
-
-## 5. Plugin
+## 4. Plugin
 
 * Menú izquierdo → Plugin → Plugins instalados  → Eliminar:
 
@@ -219,6 +212,18 @@
 ***
 
 <img width="1154" height="895" alt="image" src="https://github.com/user-attachments/assets/3945e35c-7aad-4e8b-946b-47fdf81b4d23" />
+
+***
+
+## 5. Herramientas
+
+* Menú izquierdo → Herramientas → Salud del sitio → Verificar que todo esté bien
+
+***
+
+<img width="988" height="887" alt="image" src="https://github.com/user-attachments/assets/d59f1748-934a-4ba4-b8d8-82ed9dd0d80c" />
+
+***
 
 ## Referencias
 
