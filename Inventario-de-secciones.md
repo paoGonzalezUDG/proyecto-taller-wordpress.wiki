@@ -8,7 +8,11 @@
 
 Reemplazar el texto `Principal` por:
 
+***
+
     Recal limpieza profesional de calzado
+
+***
 
 <img width="290" height="238" alt="image" src="https://github.com/user-attachments/assets/91d63586-0aaa-4ce8-a485-0a5ebda809e4" />
 
@@ -20,9 +24,13 @@ Reemplazar el texto `Principal` por:
 
 [Descargar imagen preview.jpg](https://drive.google.com/drive/folders/1wtrlDP-H0BEnNDXH2c2WC6IBDHqoL_0U?usp=sharing)
 
+***
+
 <img width="892" height="238" alt="image" src="https://github.com/user-attachments/assets/234155a0-daed-403e-9d59-74a8ff47a493" />
 
 <img width="265" height="228" alt="image" src="https://github.com/user-attachments/assets/94d2a9f8-d112-41eb-b0c3-6ed5161dfdbb" />
+
+***
 
 * Guardar cambios
 
@@ -40,19 +48,25 @@ Reemplazar el texto `Principal` por:
 
 ***
 
-Título
+> Título
 
     Recal limpieza profesional de calzado
 
-Extracto
+***
+
+> Extracto
 
     Especialistas en limpieza y reacondicionamiento de calzado laboral, EPI y vestuario técnico. +20 años de experiencia. Solicita tu recogida hoy.
+
+***
 
 <img width="272" height="687" alt="image" src="https://github.com/user-attachments/assets/ebdf552f-a5ff-4d64-862e-57a5abe184d0" />
 
 ***
 
 ### Ajustes del sitio
+
+***
 
 <img width="291" height="339" alt="image" src="https://github.com/user-attachments/assets/9de3612d-ca15-4ef1-9fd6-53f776a10ef8" />
 
@@ -68,13 +82,19 @@ Extracto
 
     #002B89
 
+***
+
 > Secundario
 
     #1B8700
 
+***
+
 > Texto
 
     #727272
+
+***
 
 > Énfasis
 
@@ -92,11 +112,17 @@ Extracto
 
     #FFFFFF
 
+***
+
 > Gris Claro
 
     #F2F4F7
 
+***
+
 * Guardar cambios
+
+***
 
 <img width="274" height="351" alt="image" src="https://github.com/user-attachments/assets/d8e129fc-0267-4b42-bb3a-c0c85adf277f" />
 
@@ -106,6 +132,8 @@ Extracto
 
 * Desactivar `Mostrar ajustes globales`
 
+***
+
 <img width="291" height="174" alt="image" src="https://github.com/user-attachments/assets/6b22a62b-2222-4825-a070-a977771cf0d3" />
 
 ***
@@ -114,21 +142,31 @@ Extracto
 
 Deja la misma configuración
 
+***
+
 > Principal
 
 <img width="265" height="548" alt="image" src="https://github.com/user-attachments/assets/10f592c3-2be8-434e-baaa-70c776f4bf36" />
+
+***
 
 > Secundario
 
 <img width="275" height="549" alt="image" src="https://github.com/user-attachments/assets/dbf58960-d1dc-4516-a66f-b9f8295e2bed" />
 
+***
+
 > Texto
 
 <img width="265" height="526" alt="image" src="https://github.com/user-attachments/assets/760b3e8e-fd1f-456f-b3ec-5c4f53ea28f7" />
 
+***
+
 > Énfasis
 
 <img width="274" height="568" alt="image" src="https://github.com/user-attachments/assets/959fa724-47ce-4c55-8e99-ab28368acde0" />
+
+***
 
 * Guardar cambios
 
@@ -137,6 +175,8 @@ Deja la misma configuración
 ### Tipografía
 
 <img width="284" height="275" alt="image" src="https://github.com/user-attachments/assets/5134b871-af35-413d-a8a3-53ccfd64c38d" />
+
+***
 
 * Espaciado de párrafos
 
@@ -168,7 +208,6 @@ Deja la misma configuración
 
 <img width="279" height="380" alt="image" src="https://github.com/user-attachments/assets/f7fbb4fb-05db-4b38-a4ef-18f65a547cb2" />
 
-
 ***
 
 * Guardar cambios
@@ -196,6 +235,7 @@ Deja la misma configuración
 > Tipo de borde
 
 <img width="286" height="383" alt="image" src="https://github.com/user-attachments/assets/2f979c8e-313d-49e2-b06e-a3f3d808f837" />
+
 <img width="279" height="462" alt="image" src="https://github.com/user-attachments/assets/bf22524d-cf4b-46c5-8d33-06b8ca31db0f" />
 
 ***
@@ -242,16 +282,19 @@ Deja la misma configuración
 
 * Guardar cambios
 
+***
+
 <img width="295" height="654" alt="image" src="https://github.com/user-attachments/assets/ef764403-aa68-461d-bd84-1a24fe863f74" />
 
 ***
-
 
 ### Configuración adicional
 
 <img width="293" height="666" alt="image" src="https://github.com/user-attachments/assets/ceb4897a-35f7-45f4-a805-4f7b762645e3" />
 
-Deja los siguientes parámetros igual:
+***
+
+* Deja los siguientes parámetros igual:
 
 ***
 
@@ -281,11 +324,12 @@ Deja los siguientes parámetros igual:
 
 <img width="261" height="194" alt="image" src="https://github.com/user-attachments/assets/d565989a-ed89-40e4-a424-479b02795c01" />
 
+***
+
 * Hero
+
+***
 
 > Encabezado
 
     Limpieza y reutilización de calzado laboral y EPI
-
-
-***
